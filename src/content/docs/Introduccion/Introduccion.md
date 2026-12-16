@@ -20,5 +20,5 @@ El objetivo de esta documentación es:
 La documentación está dividida principalmente en dos grandes secciones:
 
 *   **[Proyectos](/proyectos/)**: En esta sección encontrarás información detallada de mis proyectos que haya realizado o esté en desarrollo, relacionados con el mundo de sistemas, redes y ciberseguridad.
-*   **[Laboratorios](/laboratorios/)**: En esta sección encontrarás información detallada de laboratorios prácticos realizados, configuraciones de infraestructura de red y despliegues de máquinas para poner en práctica mis conocimientos en sistemas, redes y ciberseguridad y otras áreas relacionadas.
+*   **[Laboratorios](/laboratorios/pfsense-wazuh/)**: En esta sección encontrarás información detallada de laboratorios prácticos realizados, configuraciones de infraestructura de red y despliegues de máquinas para poner en práctica mis conocimientos en sistemas, redes y ciberseguridad y otras áreas relacionadas.
 

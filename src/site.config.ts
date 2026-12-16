@@ -42,6 +42,10 @@ export const menuLinks: { path: string; title: string }[] = [
 		title: "Sobre mí",
 	},
 	{
+		path: "/#trayectoria",
+		title: "Trayectoria",
+	},
+	{
 		path: "/proyectos/",
 		title: "Wiki & Proyectos",
 	},
